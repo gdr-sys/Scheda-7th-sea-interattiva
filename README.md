@@ -26,4 +26,4 @@ A fast, private, and offline-ready digital character sheet for 7th Sea. Manage y
 
 ## 📄 License
 
-MIT
+© 2026 Noemi Marcolini. All rights reserved. The published app is free to use; copying, modifying, republishing or reusing the code requires the author's written permission. Full text in [LICENSE](LICENSE).
